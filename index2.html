@@ -1,0 +1,3025 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
+    <title>أجزاء الكمبيوتر للأطفال</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .separator {
+            width: 100%;
+            height: 50px;
+            background: linear-gradient(to right, #070708, #31183c);
+        }
+
+        .slide-container {
+            width: 100%;
+            min-height: 100vh;
+            position: relative;
+            background: linear-gradient(to bottom right, #8e44ad, #3b82f6);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        .circle {
+            position: absolute;
+            border-radius: 50%;
+        }
+
+        .title {
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 2px 2px 0 #2c3e50;
+            line-height: 1.2;
+            font-size: clamp(2rem, 5vw, 4rem);
+            text-align: center;
+        }
+
+        .subtitle {
+            color: #ffffff;
+            font-weight: 700;
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+            text-align: center;
+        }
+
+        .computer-icon {
+            animation: float 3s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .illustration-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 1.5rem;
+            width: 100%;
+            max-width: clamp(300px, 80vw, 800px);
+        }
+
+        .illustration-box {
+            background-color: white;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: clamp(120px, 30vw, 200px);
+        }
+
+        .illustration-box i {
+            font-size: clamp(3rem, 8vw, 5rem);
+        }
+
+        .illustration-box p {
+            font-size: clamp(0.9rem, 2vw, 1.2rem);
+            font-weight: bold;
+            color: #1f2937;
+            margin-top: 0.5rem;
+        }
+
+        .equals-sign {
+            color: white;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            font-weight: bold;
+        }
+
+        .decorative-icon {
+            position: absolute;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            color: white;
+            opacity: 0.6;
+        }
+
+        .start-adventure {
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .start-adventure i {
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1024px) {
+            .slide-container {
+                padding: 1.5rem 0.75rem;
+            }
+
+            .title {
+                font-size: clamp(1.8rem, 4.5vw, 3rem);
+            }
+
+            .subtitle {
+                font-size: clamp(0.9rem, 2vw, 1.2rem);
+            }
+
+            .illustration-box {
+                width: clamp(100px, 25vw, 180px);
+                padding: 1rem;
+            }
+
+            .illustration-box i {
+                font-size: clamp(2.5rem, 7vw, 4rem);
+            }
+
+            .equals-sign {
+                font-size: clamp(1.8rem, 5vw, 3rem);
+            }
+
+            .circle:nth-child(1) {
+                width: 200px;
+                height: 200px;
+                top: -50px;
+                left: -50px;
+            }
+
+            .circle:nth-child(2) {
+                width: 180px;
+                height: 180px;
+                bottom: -30px;
+                right: 50px;
+            }
+
+            .circle:nth-child(3) {
+                width: 150px;
+                height: 150px;
+                top: 50px;
+                right: -30px;
+            }
+
+            .decorative-icon {
+                font-size: clamp(1.2rem, 3.5vw, 2rem);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .slide-container {
+                padding: 1rem 0.5rem;
+            }
+
+            .title {
+                font-size: clamp(1.5rem, 5vw, 2.5rem);
+            }
+
+            .subtitle {
+                font-size: clamp(0.8rem, 2.5vw, 1rem);
+            }
+
+            .illustration-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .illustration-box {
+                width: clamp(80px, 40vw, 150px);
+                padding: 0.75rem;
+            }
+
+            .illustration-box i {
+                font-size: clamp(2rem, 6vw, 3rem);
+            }
+
+            .illustration-box p {
+                font-size: clamp(0.8rem, 2vw, 1rem);
+            }
+
+            .equals-sign {
+                font-size: clamp(1.5rem, 4vw, 2rem);
+                margin: 0.5rem 0;
+            }
+
+            .circle:nth-child(1) {
+                width: 120px;
+                height: 120px;
+                top: -30px;
+                left: -30px;
+            }
+
+            .circle:nth-child(2) {
+                width: 100px;
+                height: 100px;
+                bottom: -20px;
+                right: 20px;
+            }
+
+            .circle:nth-child(3) {
+                width: 80px;
+                height: 80px;
+                top: 30px;
+                right: -20px;
+            }
+
+            .decorative-icon {
+                font-size: clamp(1rem, 3vw, 1.5rem);
+            }
+
+            .start-adventure {
+                margin-top: 1rem;
+            }
+
+            .start-adventure i {
+                font-size: clamp(0.8rem, 2vw, 1.2rem);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slide-container">
+        <!-- Decorative circles -->
+        <div class="circle bg-yellow-300 opacity-30"></div>
+        <div class="circle bg-green-300 opacity-30"></div>
+        <div class="circle bg-red-300 opacity-30"></div>
+        <div class="flex flex-col items-center justify-center h-full">
+            <div class="text-center px-4">
+                <h1 class="title mb-4">مرحبا بكم في رحلة داخل الكمبيوتر!</h1>
+                <p class="subtitle mb-6">اكتشفوا أجزاء الكمبيوتر بطريقة ممتعة وسهلة - رحلة شيقة للأطفال والشباب</p>
+            </div>
+            <div class="illustration-container">
+                <div class="illustration-box transform -rotate-3">
+                    <i class="fas fa-brain text-pink-500"></i>
+                    <p>جسم الإنسان</p>
+                </div>
+                <div class="equals-sign">=</div>
+                <div class="illustration-box transform rotate-3 computer-icon">
+                    <i class="fas fa-desktop text-blue-500"></i>
+                    <p>الكمبيوتر</p>
+                </div>
+            </div>
+            <div class="start-adventure">
+                <p class="subtitle">انقر للبدء في المغامرة</p>
+                <div class="text-center mt-2">
+                    <i class="fas fa-arrow-down fa-bounce"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative elements: Computer parts -->
+        <div class="decorative-icon" style="bottom: 1rem; left: 1rem;">
+            <i class="fas fa-microchip"></i>
+        </div>
+        <div class="decorative-icon" style="top: 2rem; right: 2rem;">
+            <i class="fas fa-keyboard"></i>
+        </div>
+        <div class="decorative-icon" style="top: 50%; left: 1rem; transform: translateY(-50%);">
+            <i class="fas fa-memory"></i>
+        </div>
+    </div>
+    <div class="separator"></div>
+    <!-- ===================================== -->
+    <!DOCTYPE html>
+    <html dir="rtl" lang="ar">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
+        <title>ما هو الكمبيوتر؟</title>
+        <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet" />
+        <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+            rel="stylesheet" />
+        <style>
+            body {
+                font-family: 'Cairo', sans-serif;
+                overflow-x: hidden;
+                margin: 0;
+                padding: 0;
+            }
+
+            .slide-container {
+                width: 100%;
+                min-height: 100vh;
+                position: relative;
+                background-color: #3498db;
+                overflow: hidden;
+                padding: 2rem 1rem;
+            }
+
+            .circle {
+                position: absolute;
+                border-radius: 50%;
+            }
+
+            .title {
+                font-weight: 900;
+                color: #ffffff;
+                text-shadow: 2px 2px 0 #2c3e50;
+                font-size: clamp(2rem, 5vw, 3rem);
+                line-height: 1.2;
+            }
+
+            .content {
+                color: #ffffff;
+                font-weight: 700;
+                text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                font-size: clamp(1rem, 3vw, 1.5rem);
+            }
+
+            .comparison-box {
+                background-color: rgba(255, 255, 255, 0.9);
+                border-radius: 1rem;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                transition: transform 0.3s;
+                padding: 1rem;
+            }
+
+            .comparison-box:hover {
+                transform: translateY(-5px);
+            }
+
+            @media (max-width: 768px) {
+                .comparison-box {
+                    width: 100%;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="slide-container bg-blue-500">
+            <!-- Decorative circles -->
+            <div class="circle bg-yellow-300 opacity-20"
+                style="width: clamp(150px, 25vw, 200px); height: clamp(150px, 25vw, 200px); top: -50px; right: -50px;">
+            </div>
+            <div class="circle bg-green-300 opacity-20"
+                style="width: clamp(120px, 20vw, 150px); height: clamp(120px, 20vw, 150px); bottom: -40px; left: -40px;">
+            </div>
+            <!-- Header -->
+            <div class="pt-6 px-4 md:pt-10 md:px-16">
+                <h1 class="title mb-4 text-center">ما هو الكمبيوتر؟</h1>
+                <p class="content mb-6 text-center">الكمبيوتر مثل الإنسان: يفكر، يحفظ، يرى، يسمع ويتحرك! دعونا نتعرف
+                    عليه.</p>
+            </div>
+            <!-- Main content with comparison -->
+            <div class="flex justify-center items-center px-4 py-4 md:px-12 md:py-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
+                    <!-- Computer side -->
+                    <div class="flex flex-col items-center">
+                        <div class="comparison-box flex flex-col items-center">
+                            <i class="fas fa-desktop text-4xl md:text-8xl text-blue-600 mb-4"></i>
+                            <h3 class="text-lg md:text-2xl font-bold text-blue-800 mb-2">الكمبيوتر</h3>
+                            <ul class="text-sm md:text-lg text-gray-700 mr-4 list-disc">
+                                <li>يعمل بالكهرباء</li>
+                                <li>يتكون من قطع مختلفة</li>
+                                <li>ينفذ التعليمات بدقة</li>
+                                <li>يحتاج برامج ليعمل</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Human side -->
+                    <div class="flex flex-col items-center">
+                        <div class="comparison-box flex flex-col items-center">
+                            <i class="fas fa-user text-4xl md:text-8xl text-green-600 mb-4"> </i>
+                            <h3 class="text-lg md:text-2xl font-bold text-green-800 mb-2">الإنسان</h3>
+                            <ul class="text-sm md:text-lg text-gray-700 mr-4 list-disc">
+                                <li>يعمل بالغذاء</li>
+                                <li>يتكون من أعضاء مختلفة</li>
+                                <li>يفكر ويتخذ قرارات</li>
+                                <li>يحتاج تعليم ليتطور</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Bottom explanatory note -->
+            <div class="absolute bottom-4 left-0 right-0 text-center">
+                <div class="bg-white bg-opacity-80 mx-auto max-w-xl rounded-full py-2 px-4">
+                    <p class="text-base md:text-xl font-bold text-blue-800">كل جزء في الكمبيوتر يشبه عضواً في جسم
+                        الإنسان</p>
+                </div>
+            </div>
+            <!-- Decorative elements -->
+            <div class="absolute top-5 left-5">
+                <i class="fas fa-question-circle text-2xl md:text-4xl text-yellow-300"></i>
+            </div>
+            <div class="absolute bottom-5 right-5">
+                <i class="fas fa-microchip text-2xl md:text-4xl text-white opacity-60"></i>
+            </div>
+        </div>
+        <div class="separator"></div>
+        <!-- ===================================== -->
+        <!DOCTYPE html>
+        <html dir="rtl" lang="ar">
+
+        <head>
+            <meta charset="utf-8" />
+            <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                name="viewport" />
+            <title>الفرق بين الهاردوير والسوفتوير</title>
+            <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+            <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                rel="stylesheet" />
+            <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                rel="stylesheet" />
+            <style>
+                body {
+                    font-family: 'Cairo', sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    overflow-x: hidden;
+                }
+
+                .slide-container {
+                    width: 100%;
+                    min-height: 100vh;
+                    position: relative;
+                    background-color: #9b59b6;
+                    overflow: hidden;
+                }
+
+                .circle {
+                    position: absolute;
+                    border-radius: 50%;
+                }
+
+                .title {
+                    font-weight: 900;
+                    color: #ffffff;
+                    text-shadow: 2px 2px 0 #6c3483;
+                    line-height: 1.2;
+                }
+
+                .content {
+                    color: #ffffff;
+                    font-weight: 700;
+                    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                }
+
+                .comparison-box {
+                    background-color: rgba(255, 255, 255, 0.9);
+                    border-radius: 20px;
+                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                    transition: transform 0.3s;
+                }
+
+                .comparison-box:hover {
+                    transform: translateY(-5px);
+                }
+
+                /* Responsive adjustments */
+                @media (max-width: 1024px) {
+                    .title {
+                        font-size: 2.5rem;
+                    }
+
+                    .content {
+                        font-size: 1.25rem;
+                    }
+
+                    .comparison-box {
+                        padding: 1rem;
+                    }
+
+                    .comparison-box i {
+                        font-size: 4rem;
+                    }
+
+                    .comparison-box h3 {
+                        font-size: 1.5rem;
+                    }
+
+                    .comparison-box ul {
+                        font-size: 1rem;
+                    }
+
+                    .grid-cols-2 {
+                        grid-template-columns: 1fr;
+                    }
+
+                    .circle:nth-child(1) {
+                        width: 200px;
+                        height: 200px;
+                        top: -100px;
+                        right: -50px;
+                    }
+
+                    .circle:nth-child(2) {
+                        width: 150px;
+                        height: 150px;
+                        bottom: -50px;
+                        left: -25px;
+                    }
+                }
+
+                @media (max-width: 640px) {
+                    .title {
+                        font-size: 1.75rem;
+                    }
+
+                    .content {
+                        font-size: 1rem;
+                    }
+
+                    .comparison-box {
+                        padding: 0.75rem;
+                    }
+
+                    .comparison-box i {
+                        font-size: 3rem;
+                    }
+
+                    .comparison-box h3 {
+                        font-size: 1.25rem;
+                    }
+
+                    .comparison-box ul {
+                        font-size: 0.875rem;
+                    }
+
+                    .bottom-note {
+                        font-size: 1rem;
+                        padding: 0.5rem 1rem;
+                    }
+
+                    .circle:nth-child(1) {
+                        width: 150px;
+                        height: 150px;
+                        top: -75px;
+                        right: -25px;
+                    }
+
+                    .circle:nth-child(2) {
+                        width: 100px;
+                        height: 100px;
+                        bottom: -25px;
+                        left: -10px;
+                    }
+
+                    .icon-top-left,
+                    .icon-bottom-right {
+                        font-size: 1.5rem;
+                    }
+                }
+            </style>
+        </head>
+
+        <body>
+            <div class="slide-container bg-purple-600">
+                <!-- Decorative circles -->
+                <div class="circle bg-pink-300 opacity-20"
+                    style="width: 350px; height: 350px; top: -150px; right: -100px;"></div>
+                <div class="circle bg-blue-300 opacity-20"
+                    style="width: 300px; height: 300px; bottom: -100px; left: -50px;"></div>
+                <!-- Header -->
+                <div class="pt-6 px-4 sm:px-8 lg:px-16">
+                    <h1 class="title text-3xl sm:text-4xl lg:text-5xl mb-4">الفرق بين الهاردوير والسوفتوير</h1>
+                    <p class="content text-lg sm:text-xl lg:text-2xl mb-6">الهاردوير = الجسم (الأجزاء اللي ممكن تلمسها).
+                        السوفتوير = الروح (التعليمات اللي بتحرك الجهاز).</p>
+                </div>
+                <!-- Main content with comparison -->
+                <div class="flex justify-center items-center px-4 sm:px-8 lg:px-12 py-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8 w-full max-w-5xl">
+                        <!-- Hardware side -->
+                        <div class="flex flex-col items-center">
+                            <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                <i class="fas fa-microchip text-6xl sm:text-7xl lg:text-8xl text-purple-600 mb-4"></i>
+                                <h3 class="text-xl sm:text-2xl font-bold text-purple-800 mb-2">الهاردوير</h3>
+                                <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                    <li>أجزاء ملموسة يمكن رؤيتها ولمسها</li>
+                                    <li>المعالج، الذاكرة، الشاشة، لوحة المفاتيح</li>
+                                    <li>مثل أعضاء الجسم المختلفة</li>
+                                    <li>بدونه الكمبيوتر لا يوجد</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Software side -->
+                        <div class="flex flex-col items-center">
+                            <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                <i class="fas fa-code text-6xl sm:text-7xl lg:text-8xl text-pink-600 mb-4"></i>
+                                <h3 class="text-xl sm:text-2xl font-bold text-pink-800 mb-2">السوفتوير</h3>
+                                <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                    <li>برامج غير ملموسة، مثل الروح</li>
+                                    <li>نظام التشغيل، التطبيقات، الألعاب</li>
+                                    <li>مثل الروح التي تحرك الجسم</li>
+                                    <li>بدونه الكمبيوتر لا يعمل</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Bottom explanatory note -->
+                <div class="absolute bottom-4 sm:bottom-8 left-0 right-0 text-center">
+                    <div
+                        class="bg-white bg-opacity-80 mx-auto max-w-xl sm:max-w-3xl rounded-full py-2 sm:py-3 px-4 sm:px-8 bottom-note">
+                        <p class="text-lg sm:text-xl font-bold text-purple-800">مثل جسم الإنسان بلا روح، كمبيوتر بلا
+                            سوفتوير لا يعمل!</p>
+                    </div>
+                </div>
+                <!-- Decorative elements -->
+                <div class="absolute top-5 left-5 icon-top-left">
+                    <i class="fas fa-laptop-code text-2xl sm:text-3xl lg:text-4xl text-pink-300"></i>
+                </div>
+                <div class="absolute bottom-5 right-5 icon-bottom-right">
+                    <i class="fas fa-user text-2xl sm:text-3xl lg:text-4xl text-white opacity-60"></i>
+                </div>
+            </div>
+            <div class="separator"></div>
+            <!-- ===================================== -->
+            <!DOCTYPE html>
+            <html dir="rtl" lang="ar">
+
+            <head>
+                <meta charset="utf-8" />
+                <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+                <title>الكمبيوتر = جسم الإنسان؟ كيف؟</title>
+                <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+                <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&amp;display=swap"
+                    rel="stylesheet" />
+                <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                    rel="stylesheet" />
+                <style>
+                    body {
+                        font-family: 'Cairo', sans-serif;
+                        margin: 0;
+                        padding: 0;
+                    }
+
+                    .slide-container {
+                        min-height: 100vh;
+                        position: relative;
+                        background-color: #9b59b6;
+                        overflow: hidden;
+                        padding: 20px;
+                    }
+
+                    .circle {
+                        position: absolute;
+                        border-radius: 50%;
+                    }
+
+                    .title {
+                        font-weight: 900;
+                        color: #ffffff;
+                        text-shadow: 2px 2px 0 #2c3e50;
+                        line-height: 1.2;
+                    }
+
+                    .content {
+                        color: #ffffff;
+                        font-weight: 700;
+                        text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                    }
+
+                    .comparison-box {
+                        background-color: rgba(255, 255, 255, 0.9);
+                        border-radius: 20px;
+                        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                        transition: transform 0.3s;
+                    }
+
+                    .comparison-box:hover {
+                        transform: translateY(-5px);
+                    }
+
+                    .comparison-item {
+                        transition: all 0.3s ease;
+                    }
+
+                    .comparison-item:hover {
+                        transform: scale(1.05);
+                    }
+
+                    @media (max-width: 1024px) {
+                        .grid-cols-3 {
+                            grid-template-columns: 1fr 1fr;
+                        }
+                    }
+
+                    @media (max-width: 640px) {
+                        .grid-cols-3 {
+                            grid-template-columns: 1fr;
+                        }
+
+                        .title {
+                            text-align: center;
+                            font-size: 2rem;
+                        }
+
+                        .content {
+                            text-align: center;
+                            font-size: 1.5rem;
+                        }
+
+                        .comparison-item i {
+                            font-size: 3rem;
+                        }
+
+                        .comparison-item h3 {
+                            font-size: 1.2rem;
+                        }
+
+                        .comparison-item p {
+                            font-size: 1rem;
+                        }
+                    }
+                </style>
+            </head>
+
+            <body>
+                <div class="slide-container bg-purple-600">
+                    <!-- Decorative circles -->
+                    <div class="circle bg-pink-300 opacity-20"
+                        style="width: 350px; height: 350px; top: -150px; right: -100px;"></div>
+                    <div class="circle bg-indigo-300 opacity-20"
+                        style="width: 300px; height: 300px; bottom: -100px; left: -50px;"></div>
+                    <!-- Header -->
+                    <div class="pt-10 px-4">
+                        <h1 class="title text-5xl mb-6">الكمبيوتر = جسم الإنسان؟ كيف؟</h1>
+                        <p class="content text-2xl mb-6">كل جزء من الكمبيوتر يشبه عضو في جسمنا! مستعدين للمقارنة؟</p>
+                    </div>
+                    <!-- Main content with comparison -->
+                    <div class="px-4">
+                        <div class="comparison-box p-6">
+                            <div class="flex justify-center mb-6">
+                                <div class="flex items-center">
+                                    <i class="fas fa-desktop text-6xl text-purple-600"></i>
+                                    <i class="fas fa-exchange-alt text-4xl text-gray-500 mx-8"></i>
+                                    <i class="fas fa-user text-6xl text-green-600"></i>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-6">
+                                <div
+                                    class="comparison-item bg-purple-100 rounded-lg p-4 flex flex-col items-center text-center">
+                                    <i class="fas fa-microchip text-5xl text-purple-600 mb-2"></i>
+                                    <h3 class="text-xl font-bold text-purple-900">المعالج</h3>
+                                    <p class="text-lg text-purple-800">=</p>
+                                    <h3 class="text-xl font-bold text-green-800">العقل</h3>
+                                    <i class="fas fa-brain text-5xl text-green-600 mt-2"></i>
+                                </div>
+                                <div
+                                    class="comparison-item bg-blue-100 rounded-lg p-4 flex flex-col items-center text-center">
+                                    <i class="fas fa-memory text-5xl text-blue-600 mb-2"></i>
+                                    <h3 class="text-xl font-bold text-blue-900">الذاكرة (RAM)</h3>
+                                    <p class="text-lg text-blue-800">=</p>
+                                    <h3 class="text-xl font-bold text-green-800">المعدة</h3>
+                                    <i class="fas fa-utensils text-5xl text-green-600 mt-2"></i>
+                                </div>
+                                <div
+                                    class="comparison-item bg-indigo-100 rounded-lg p-4 flex flex-col items-center text-center">
+                                    <i class="fas fa-hdd text-5xl text-indigo-600 mb-2"></i>
+                                    <h3 class="text-xl font-bold text-indigo-900">القرص الصلب</h3>
+                                    <p class="text-lg text-indigo-800">=</p>
+                                    <h3 class="text-xl font-bold text-green-800">المخ</h3>
+                                    <i class="fas fa-brain text-5xl text-green-600 mt-2"></i>
+                                </div>
+                                <div
+                                    class="comparison-item bg-pink-100 rounded-lg p-4 flex flex-col items-center text-center">
+                                    <i class="fas fa-tv text-5xl text-pink-600 mb-2"></i>
+                                    <h3 class="text-xl font-bold text-pink-900">كارت الشاشة</h3>
+                                    <p class="text-lg text-pink-800">=</p>
+                                    <h3 class="text-xl font-bold text-green-800">العين</h3>
+                                    <i class="fas fa-eye text-5xl text-green-600 mt-2"></i>
+                                </div>
+                                <div
+                                    class="comparison-item bg-yellow-100 rounded-lg p-4 flex flex-col items-center text-center">
+                                    <i class="fas fa-volume-up text-5xl text-yellow-600 mb-2"></i>
+                                    <h3 class="text-xl font-bold text-yellow-900">كارت الصوت</h3>
+                                    <p class="text-lg text-yellow-800">=</p>
+                                    <h3 class="text-xl font-bold text-green-800">الأذن</h3>
+                                    <i class="fas fa-headphones text-5xl text-green-600 mt-2"></i>
+                                </div>
+                                <div
+                                    class="comparison-item bg-green-100 rounded-lg p-4 flex flex-col items-center text-center">
+                                    <i class="fas fa-keyboard text-5xl text-green-600 mb-2"></i>
+                                    <h3 class="text-xl font-bold text-green-900">لوحة المفاتيح</h3>
+                                    <p class="text-lg text-green-800">=</p>
+                                    <h3 class="text-xl font-bold text-green-800">الفم</h3>
+                                    <i class="fas fa-comment text-5xl text-green-600 mt-2"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Bottom explanatory note -->
+                    <div class="absolute bottom-8 left-0 right-0 text-center">
+                        <div class="bg-white bg-opacity-80 mx-auto max-w-3xl rounded-full py-3 px-8">
+                            <p class="text-xl font-bold text-purple-800">هيا نستكشف كل مقارنة بالتفصيل!</p>
+                        </div>
+                    </div>
+                    <!-- Decorative elements -->
+                    <div class="absolute top-5 left-5">
+                        <i class="fas fa-lightbulb text-4xl text-yellow-300"></i>
+                    </div>
+                    <div class="absolute bottom-5 right-5">
+                        <i class="fas fa-robot text-4xl text-white opacity-60"></i>
+                    </div>
+                </div>
+            </body>
+
+            </html>
+            <div class="separator"></div>
+            <!-- ===================================== -->
+            <!DOCTYPE html>
+            <html dir="rtl" lang="ar">
+
+            <head>
+                <meta charset="utf-8" />
+                <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                    name="viewport" />
+                <title>المعالج (Processor) = العقل</title>
+                <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+                <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                    rel="stylesheet" />
+                <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                    rel="stylesheet" />
+                <style>
+                    body {
+                        font-family: 'Cairo', sans-serif;
+                        overflow-x: hidden;
+                        margin: 0;
+                        padding: 0;
+                    }
+
+                    .slide-container {
+                        width: 100%;
+                        min-height: 100vh;
+                        position: relative;
+                        background-color: #9b59b6;
+                        overflow: hidden;
+                        padding: 2rem 1rem;
+                    }
+
+                    .circle {
+                        position: absolute;
+                        border-radius: 50%;
+                    }
+
+                    .title {
+                        font-weight: 900;
+                        color: #ffffff;
+                        text-shadow: 2px 2px 0 #2c3e50;
+                        font-size: clamp(2rem, 5vw, 3rem);
+                        line-height: 1.2;
+                    }
+
+                    .content {
+                        color: #ffffff;
+                        font-weight: 700;
+                        text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                        font-size: clamp(1rem, 3vw, 1.5rem);
+                    }
+
+                    .comparison-box {
+                        background-color: rgba(255, 255, 255, 0.9);
+                        border-radius: 1rem;
+                        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                        transition: transform 0.3s;
+                        padding: 1rem;
+                    }
+
+                    .comparison-box:hover {
+                        transform: translateY(-5px);
+                    }
+
+                    .comparison-box img {
+                        width: 100%;
+                        max-width: clamp(150px, 40vw, 200px);
+                        height: auto;
+                        object-fit: contain;
+                    }
+
+                    @media (max-width: 768px) {
+                        .comparison-box {
+                            width: 100%;
+                        }
+                    }
+                </style>
+            </head>
+
+            <body>
+                <div class="slide-container bg-purple-600">
+                    <!-- Decorative circles -->
+                    <div class="circle bg-yellow-300 opacity-20"
+                        style="width: clamp(150px, 25vw, 200px); height: clamp(150px, 25vw, 200px); top: -50px; right: -50px;">
+                    </div>
+                    <div class="circle bg-green-300 opacity-20"
+                        style="width: clamp(120px, 20vw, 150px); height: clamp(120px, 20vw, 150px); bottom: -40px; left: -40px;">
+                    </div>
+                    <!-- Header -->
+                    <div class="pt-6 px-4 md:pt-10 md:px-16">
+                        <h1 class="title mb-4 text-center">المعالج (Processor) = العقل</h1>
+                        <p class="content mb-6 text-center">المعالج هو عقل الكمبيوتر: يفكر ويقرر ويعمل بسرعة سوبر!
+                            العقل عند الإنسان هو المسؤول عن التفكير أيضاً.</p>
+                    </div>
+                    <!-- Main content with comparison -->
+                    <div class="flex justify-center items-center px-4 py-4 md:px-12 md:py-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
+                            <!-- CPU side -->
+                            <div class="flex flex-col items-center">
+                                <div class="comparison-box flex flex-col items-center">
+                                    <img alt="المعالج" class="mb-4"
+                                        src="https://page.gensparksite.com/slides_images/2a35f760e5ce8051219c24af726cf61a.jpg" />
+                                    <h3 class="text-lg md:text-2xl font-bold text-purple-800 mb-2">المعالج (CPU)
+                                    </h3>
+                                    <ul class="text-sm md:text-lg text-gray-700 mr-4 list-disc">
+                                        <li>يحسب مليارات العمليات في الثانية</li>
+                                        <li>يتخذ القرارات داخل الكمبيوتر</li>
+                                        <li>يشغل البرامج والألعاب</li>
+                                        <li>يتحكم في كل أجزاء الكمبيوتر</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- Brain side -->
+                            <div class="flex flex-col items-center">
+                                <div class="comparison-box flex flex-col items-center">
+                                    <i class="fas fa-brain text-4xl md:text-8xl text-pink-600 mb-4"></i>
+                                    <h3 class="text-lg md:text-2xl font-bold text-pink-800 mb-2">العقل البشري</h3>
+                                    <ul class="text-sm md:text-lg text-gray-700 mr-4 list-disc">
+                                        <li>يفكر ويتخيل ويبدع</li>
+                                        <li>يتخذ القرارات ويحل المشكلات</li>
+                                        <li>يتعلم من التجارب السابقة</li>
+                                        <li>يتحكم في كل وظائف الجسم</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Bottom explanatory note -->
+                    <div class="absolute bottom-4 left-0 right-0 text-center">
+                        <div class="bg-white bg-opacity-80 mx-auto max-w-xl rounded-full py-2 px-4">
+                            <p class="text-base md:text-xl font-bold text-purple-800">كلاهما مركز التحكم والذكاء!
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Decorative elements -->
+                    <div class="absolute top-5 left-5">
+                        <i class="fas fa-microchip text-2xl md:text-4xl text-yellow-300"></i>
+                    </div>
+                    <div class="absolute bottom-5 right-5">
+                        <i class="fas fa-cogs text-2xl md:text-4xl text-white opacity-60"></i>
+                    </div>
+                </div>
+                <div class="separator"></div>
+                <!-- ===================================== -->
+                <!DOCTYPE html>
+                <html dir="rtl" lang="ar">
+
+                <head>
+                    <meta charset="utf-8" />
+                    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                        name="viewport" />
+                    <title>الذاكرة (RAM) = المعدة</title>
+                    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                        rel="stylesheet" />
+                    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                        rel="stylesheet" />
+                    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                        rel="stylesheet" />
+                    <style>
+                        body {
+                            font-family: 'Cairo', sans-serif;
+                            margin: 0;
+                            padding: 0;
+                            overflow-x: hidden;
+                        }
+
+                        .slide-container {
+                            width: 100%;
+                            min-height: 100vh;
+                            position: relative;
+                            background-color: #9b59b6;
+                            overflow: hidden;
+                        }
+
+                        .circle {
+                            position: absolute;
+                            border-radius: 50%;
+                        }
+
+                        .title {
+                            font-weight: 900;
+                            color: #ffffff;
+                            text-shadow: 2px 2px 0 #2c3e50;
+                            line-height: 1.2;
+                        }
+
+                        .content {
+                            color: #ffffff;
+                            font-weight: 700;
+                            text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                        }
+
+                        .comparison-box {
+                            background-color: rgba(255, 255, 255, 0.9);
+                            border-radius: 20px;
+                            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                            transition: transform 0.3s;
+                        }
+
+                        .comparison-box:hover {
+                            transform: translateY(-5px);
+                        }
+
+                        /* Responsive adjustments */
+                        @media (max-width: 1024px) {
+                            .title {
+                                font-size: 2.5rem;
+                            }
+
+                            .content {
+                                font-size: 1.25rem;
+                            }
+
+                            .comparison-box {
+                                padding: 1rem;
+                            }
+
+                            .comparison-box img {
+                                width: 100%;
+                                max-width: 200px;
+                            }
+
+                            .comparison-box i {
+                                font-size: 4rem;
+                            }
+
+                            .comparison-box h3 {
+                                font-size: 1.5rem;
+                            }
+
+                            .comparison-box ul {
+                                font-size: 1rem;
+                            }
+
+                            .grid-cols-2 {
+                                grid-template-columns: 1fr;
+                            }
+
+                            .circle:nth-child(1) {
+                                width: 200px;
+                                height: 200px;
+                                top: -100px;
+                                right: -50px;
+                            }
+
+                            .circle:nth-child(2) {
+                                width: 150px;
+                                height: 150px;
+                                bottom: -50px;
+                                left: -25px;
+                            }
+                        }
+
+                        @media (max-width: 640px) {
+                            .title {
+                                font-size: 1.75rem;
+                            }
+
+                            .content {
+                                font-size: 1rem;
+                            }
+
+                            .comparison-box {
+                                padding: 0.75rem;
+                            }
+
+                            .comparison-box img {
+                                max-width: 150px;
+                            }
+
+                            .comparison-box i {
+                                font-size: 3rem;
+                            }
+
+                            .comparison-box h3 {
+                                font-size: 1.25rem;
+                            }
+
+                            .comparison-box ul {
+                                font-size: 0.875rem;
+                            }
+
+                            .bottom-note {
+                                font-size: 1rem;
+                                padding: 0.5rem 1rem;
+                            }
+
+                            .circle:nth-child(1) {
+                                width: 150px;
+                                height: 150px;
+                                top: -75px;
+                                right: -25px;
+                            }
+
+                            .circle:nth-child(2) {
+                                width: 100px;
+                                height: 100px;
+                                bottom: -25px;
+                                left: -10px;
+                            }
+
+                            .icon-top-left,
+                            .icon-bottom-right {
+                                font-size: 1.5rem;
+                            }
+                        }
+                    </style>
+                </head>
+
+                <body>
+                    <div class="slide-container bg-purple-600">
+                        <!-- Decorative circles -->
+                        <div class="circle bg-yellow-300 opacity-20"
+                            style="width: 350px; height: 350px; top: -150px; right: -100px;"></div>
+                        <div class="circle bg-green-300 opacity-20"
+                            style="width: 300px; height: 300px; bottom: -100px; left: -50px;"></div>
+                        <!-- Header -->
+                        <div class="pt-6 px-4 sm:px-8 lg:px-16">
+                            <h1 class="title text-3xl sm:text-4xl lg:text-5xl mb-4">الذاكرة (RAM) = المعدة</h1>
+                            <p class="content text-lg sm:text-xl lg:text-2xl mb-6">RAM زي المعدة، تحفظ المعلومات
+                                لفترة قصيرة. RAM تحفظ البيانات اللي نحتاجها بسرعة.</p>
+                        </div>
+                        <!-- Main content with comparison -->
+                        <div class="flex justify-center items-center px-4 sm:px-8 lg:px-12 py-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8 w-full max-w-5xl">
+                                <!-- RAM side -->
+                                <div class="flex flex-col items-center">
+                                    <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                        <img alt="RAM memory and stomach comparison"
+                                            class="w-full max-w-xs sm:max-w-sm lg:max-w-md h-auto mb-4 rounded-lg"
+                                            src="https://page.gensparksite.com/slides_images/62925991e97a1541a78f021ad1620d4e.jpg" />
+                                        <h3 class="text-xl sm:text-2xl font-bold text-purple-800 mb-2">الذاكرة RAM
+                                        </h3>
+                                        <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                            <li>تحفظ البيانات لفترة قصيرة</li>
+                                            <li>سريعة جداً في الوصول للبيانات</li>
+                                            <li>تفقد كل شيء عند انقطاع الكهرباء</li>
+                                            <li>كلما زادت مساحتها كان الكمبيوتر أسرع</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- Stomach side -->
+                                <div class="flex flex-col items-center">
+                                    <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                        <i
+                                            class="fas fa-utensils text-6xl sm:text-7xl lg:text-8xl text-red-600 mb-4"></i>
+                                        <h3 class="text-xl sm:text-2xl font-bold text-red-800 mb-2">المعدة</h3>
+                                        <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                            <li>تخزن الطعام لفترة قصيرة</li>
+                                            <li>تعطي الجسم طاقة سريعة</li>
+                                            <li>تحتاج لتعبئة دائمة</li>
+                                            <li>كلما أكلنا أكثر، زادت الطاقة المتوفرة</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Bottom explanatory note -->
+                        <div class="absolute bottom-4 sm:bottom-8 left-0 right-0 text-center">
+                            <div
+                                class="bg-white bg-opacity-80 mx-auto max-w-xl sm:max-w-3xl rounded-full py-2 sm:py-3 px-4 sm:px-8 bottom-note">
+                                <p class="text-lg sm:text-xl font-bold text-purple-800">الاثنين لازم يكونوا كبار
+                                    كفاية عشان يشتغلوا كويس!</p>
+                            </div>
+                        </div>
+                        <!-- Decorative elements -->
+                        <div class="absolute top-5 left-5 icon-top-left">
+                            <i class="fas fa-memory text-2xl sm:text-3xl lg:text-4xl text-yellow-300"></i>
+                        </div>
+                        <div class="absolute bottom-5 right-5 icon-bottom-right">
+                            <i class="fas fa-microchip text-2xl sm:text-3xl lg:text-4xl text-white opacity-60"></i>
+                        </div>
+                    </div>
+                    <div class="separator"></div>
+                    <!-- ===================================== -->
+                    <!DOCTYPE html>
+                    <html dir="rtl" lang="ar">
+
+                    <head>
+                        <meta charset="utf-8" />
+                        <meta name="viewport"
+                            content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                        <title>القرص الصلب (Hard Disk) = المخزن/الذاكرة الطويلة</title>
+                        <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                            rel="stylesheet" />
+                        <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                            rel="stylesheet" />
+                        <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                            rel="stylesheet" />
+                        <style>
+                            body {
+                                font-family: 'Cairo', sans-serif;
+                                margin: 0;
+                                padding: 0;
+                                overflow-x: hidden;
+                            }
+
+                            .slide-container {
+                                width: 100vw;
+                                min-height: 100vh;
+                                position: relative;
+                                background-color: #3498db;
+                                overflow: hidden;
+                            }
+
+                            .circle {
+                                position: absolute;
+                                border-radius: 50%;
+                            }
+
+                            .title {
+                                font-weight: 900;
+                                color: #ffffff;
+                                text-shadow: 2px 2px 0 #2c3e50;
+                                line-height: 1.2;
+                            }
+
+                            .content {
+                                color: #ffffff;
+                                font-weight: 700;
+                                text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                            }
+
+                            .comparison-box {
+                                background-color: rgba(255, 255, 255, 0.9);
+                                border-radius: 20px;
+                                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                                transition: transform 0.3s;
+                            }
+
+                            .comparison-box:hover {
+                                transform: translateY(-5px);
+                            }
+
+                            .image-container {
+                                width: 100%;
+                                max-width: 320px;
+                                max-height: 200px;
+                                overflow: hidden;
+                                border-radius: 10px;
+                                margin-bottom: 15px;
+                            }
+
+                            .comparison-image {
+                                width: 100%;
+                                height: auto;
+                                object-fit: cover;
+                            }
+
+                            @media (max-width: 768px) {
+                                .slide-container {
+                                    min-height: auto;
+                                    padding-bottom: 2rem;
+                                }
+
+                                .title {
+                                    font-size: 1.5rem;
+                                }
+
+                                .content {
+                                    font-size: 1rem;
+                                }
+
+                                .grid {
+                                    grid-template-columns: 1fr;
+                                    gap: 1rem;
+                                }
+
+                                .comparison-box {
+                                    padding: 1rem;
+                                }
+
+                                .image-container {
+                                    max-width: 100%;
+                                }
+
+                                .fas.fa-brain {
+                                    font-size: 4rem;
+                                }
+
+                                .text-2xl {
+                                    font-size: 1.25rem;
+                                }
+
+                                .text-lg {
+                                    font-size: 0.875rem;
+                                }
+
+                                .bottom-note {
+                                    max-width: 90%;
+                                    padding: 0.5rem 1rem;
+                                    font-size: 0.875rem;
+                                }
+
+                                .circle {
+                                    display: none;
+                                    /* Hide decorative circles on small screens */
+                                }
+
+                                .fas.fa-hdd,
+                                .fas.fa-save {
+                                    font-size: 1.5rem;
+                                }
+                            }
+
+                            @media (min-width: 769px) and (max-width: 1024px) {
+                                .title {
+                                    font-size: 2.5rem;
+                                }
+
+                                .content {
+                                    font-size: 1.25rem;
+                                }
+
+                                .image-container {
+                                    max-width: 250px;
+                                }
+
+                                .fas.fa-brain {
+                                    font-size: 6rem;
+                                }
+                            }
+                        </style>
+                    </head>
+
+                    <body>
+                        <div class="slide-container bg-blue-500">
+                            <!-- Decorative circles -->
+                            <div class="circle bg-yellow-300 opacity-20"
+                                style="width: 20vw; height: 20vw; top: -10vw; right: -5vw;"></div>
+                            <div class="circle bg-green-300 opacity-20"
+                                style="width: 15vw; height: 15vw; bottom: -5vw; left: -2.5vw;"></div>
+                            <!-- Header -->
+                            <div class="pt-6 px-4 md:pt-10 md:px-16">
+                                <h1 class="title text-3xl md:text-5xl mb-6">القرص الصلب (Hard Disk) = المخزن/الذاكرة
+                                    الطويلة</h1>
+                                <p class="content text-xl md:text-2xl mb-6">القرص الصلب يخزن المعلومات لفترة طويلة، زي
+                                    ما المخ عند الإنسان بيخزن الذكريات.</p>
+                            </div>
+                            <!-- Main content with comparison -->
+                            <div class="flex justify-center items-center px-4 md:px-12 py-4">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 w-full">
+                                    <!-- Hard Disk side -->
+                                    <div class="flex flex-col items-center">
+                                        <div class="comparison-box p-4 md:p-6 flex flex-col items-center">
+                                            <div class="image-container">
+                                                <img alt="القرص الصلب والمخ" class="comparison-image rounded-lg"
+                                                    src="https://page.gensparksite.com/slides_images/8ef77cb364c7469e4c3a96114f35da36.jpg" />
+                                            </div>
+                                            <h3 class="text-xl md:text-2xl font-bold text-blue-800 mb-2">القرص الصلب
+                                                (Hard Disk)</h3>
+                                            <ul class="text-base md:text-lg text-gray-700 mr-4 list-disc">
+                                                <li>يخزن الملفات والبرامج لسنوات</li>
+                                                <li>حجمه كبير (تيرابايت)</li>
+                                                <li>يحتفظ بالبيانات حتى بعد إطفاء الكمبيوتر</li>
+                                                <li>يشبه مخزن كبير ل الملفات</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <!-- Brain/Long-term Memory side -->
+                                    <div class="flex flex-col items-center">
+                                        <div class="comparison-box p-4 md:p-6 flex flex-col items-center">
+                                            <i class="fas fa-brain text-6xl md:text-8xl text-purple-600 mb-4"></i>
+                                            <h3 class="text-xl md:text-2xl font-bold text-purple-800 mb-2">الذاكرة
+                                                الطويلة (المخ)</h3>
+                                            <ul class="text-base md:text-lg text-gray-700 mr-4 list-disc">
+                                                <li>يخزن الذكريات والمعلومات لسنوات</li>
+                                                <li>سعة تخزين هائلة (ذكريات العمر)</li>
+                                                <li>يحتفظ بالذكريات حتى بعد النوم</li>
+                                                <li>يشبه مكتبة من الذكريات</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Bottom explanatory note -->
+                            <div class="absolute bottom-4 md:bottom-8 left-0 right-0 text-center">
+                                <div
+                                    class="bg-white bg-opacity-80 mx-auto max-w-3xl rounded-full py-2 md:py-3 px-4 md:px-8 bottom-note">
+                                    <p class="text-lg md:text-xl font-bold text-blue-800">الاثنين بيحفظوا المعلومات
+                                        لفترة طويلة جداً!</p>
+                                </div>
+                            </div>
+                            <!-- Decorative elements -->
+                            <div class="absolute top-5 left-5">
+                                <i class="fas fa-hdd text-2xl md:text-4xl text-yellow-300"></i>
+                            </div>
+                            <div class="absolute bottom-5 right-5">
+                                <i class="fas fa-save text-2xl md:text-4xl text-white opacity-60"></i>
+                            </div>
+                        </div>
+                        <div class="separator"></div>
+                        <!-- ===================================== -->
+                        <!DOCTYPE html>
+                        <html dir="rtl" lang="ar">
+
+                        <head>
+                            <meta charset="utf-8" />
+                            <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                                name="viewport" />
+                            <title>كارت الشاشة (GPU) = العين</title>
+                            <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                rel="stylesheet" />
+                            <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                rel="stylesheet" />
+                            <link
+                                href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                rel="stylesheet" />
+                            <style>
+                                body {
+                                    font-family: 'Cairo', sans-serif;
+                                    margin: 0;
+                                    padding: 0;
+                                    overflow-x: hidden;
+                                }
+
+                                .slide-container {
+                                    width: 100vw;
+                                    min-height: 100vh;
+                                    position: relative;
+                                    background-color: #9b59b6;
+                                    overflow: hidden;
+                                }
+
+                                .circle {
+                                    position: absolute;
+                                    border-radius: 50%;
+                                }
+
+                                .title {
+                                    font-weight: 900;
+                                    color: #ffffff;
+                                    text-shadow: 2px 2px 0 #2c3e50;
+                                    line-height: 1.2;
+                                }
+
+                                .content {
+                                    color: #ffffff;
+                                    font-weight: 700;
+                                    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                                }
+
+                                .comparison-box {
+                                    background-color: rgba(255, 255, 255, 0.9);
+                                    border-radius: 20px;
+                                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                                    transition: transform 0.3s;
+                                }
+
+                                .comparison-box:hover {
+                                    transform: translateY(-5px);
+                                }
+
+                                .main-comparison-image {
+                                    width: 100%;
+                                    max-width: 90%;
+                                    border-radius: 15px;
+                                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+                                    object-fit: contain;
+                                }
+
+                                @media (max-width: 640px) {
+                                    .circle {
+                                        display: none;
+                                        /* Hide decorative circles on small screens */
+                                    }
+
+                                    .grid-cols-2 {
+                                        grid-template-columns: 1fr;
+                                        /* Stack comparison boxes vertically */
+                                    }
+
+                                    .main-comparison-image {
+                                        max-height: 40vh;
+                                        /* Limit image height on small screens */
+                                    }
+
+                                    .fas {
+                                        font-size: 1.5rem !important;
+                                        /* Smaller icons on mobile */
+                                    }
+                                }
+
+                                @media (min-width: 641px) and (max-width: 1024px) {
+                                    .circle {
+                                        transform: scale(0.7);
+                                        /* Scale down circles for tablets */
+                                    }
+                                }
+                            </style>
+                        </head>
+
+                        <body>
+                            <div class="slide-container bg-purple-500">
+                                <!-- Decorative circles -->
+                                <div class="circle bg-pink-300 opacity-20"
+                                    style="width: 20vw; height: 20vw; top: -10vw; right: -5vw;"></div>
+                                <div class="circle bg-blue-300 opacity-20"
+                                    style="width: 15vw; height: 15vw; bottom: -5vw; left: -3vw;"></div>
+                                <!-- Header -->
+                                <div class="pt-6 px-4 sm:pt-8 sm:px-8 md:pt-10 md:px-16">
+                                    <h1 class="title text-3xl sm:text-4xl md:text-5xl mb-4 sm:mb-6">كارت الشاشة (GPU) =
+                                        العين</h1>
+                                    <p class="content text-lg sm:text-xl md:text-2xl mb-4 sm:mb-6">كارت الشاشة يُظهِر
+                                        الصور والألوان، زي العين اللي بتشوف! الاتنين يخلونا نشوف العالم من حوالينا أو
+                                        على الشاشة.</p>
+                                </div>
+                                <!-- Main content with comparison image -->
+                                <div class="flex justify-center items-center px-4 sm:px-8 md:px-12 mb-4">
+                                    <div class="w-full flex justify-center">
+                                        <img alt="مقارنة بين كارت الشاشة والعين"
+                                            class="main-comparison-image h-auto sm:h-64 md:h-80 object-contain"
+                                            src="https://page.gensparksite.com/slides_images/4a451dea80150b16803d527835a183c3.jpg" />
+                                    </div>
+                                </div>
+                                <!-- Comparison details -->
+                                <div class="flex justify-center items-center px-4 sm:px-8 md:px-12">
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8 w-full">
+                                        <!-- GPU side -->
+                                        <div class="flex flex-col items-center">
+                                            <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                                <h3 class="text-xl sm:text-2xl font-bold text-purple-800 mb-2">كارت
+                                                    الشاشة (GPU)</h3>
+                                                <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                                    <li>يعالج الصور والألوان</li>
+                                                    <li>يُظهر الرسومات بوضوح</li>
+                                                    <li>يجعل الألعاب جميلة وسريعة</li>
+                                                    <li>يساعد في عرض الفيديوهات</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <!-- Eye side -->
+                                        <div class="flex flex-col items-center">
+                                            <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                                <h3 class="text-xl sm:text-2xl font-bold text-purple-800 mb-2">العين
+                                                </h3>
+                                                <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                                    <li>تلتقط الضوء والألوان</li>
+                                                    <li>ترسل الصور للمخ</li>
+                                                    <li>تميز الأشكال والحركة</li>
+                                                    <li>تساعدنا في فهم العالم</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Bottom explanatory note -->
+                                <div class="absolute bottom-4 sm:bottom-6 md:bottom-8 left-0 right-0 text-center">
+                                    <div
+                                        class="bg-white bg-opacity-80 mx-auto max-w-xl sm:max-w-2xl md:max-w-3xl rounded-full py-2 sm:py-3 px-4 sm:px-8">
+                                        <p class="text-base sm:text-lg md:text-xl font-bold text-purple-800">بفضل كارت
+                                            الشاشة والعين، نقدر نشوف ونستمتع بالعالم الملون!</p>
+                                    </div>
+                                </div>
+                                <!-- Decorative elements -->
+                                <div class="absolute top-3 sm:top-4 md:top-5 left-3 sm:left-4 md:left-5">
+                                    <i class="fas fa-palette text-2xl sm:text-3xl md:text-4xl text-yellow-300"></i>
+                                </div>
+                                <div class="absolute bottom-3 sm:bottom-4 md:bottom-5 right-3 sm:right-4 md:right-5">
+                                    <i
+                                        class="fas fa-gamepad text-2xl sm:text-3xl md:text-4xl text-white opacity-60"></i>
+                                </div>
+                            </div>
+                        </body>
+
+                        </html>
+                        <div class="separator"></div>
+                        <!-- ===================================== -->
+                        <!DOCTYPE html>
+                        <html dir="rtl" lang="ar">
+
+                        <head>
+                            <meta charset="utf-8" />
+                            <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                                name="viewport" />
+                            <title>كارت الصوت = الأذن</title>
+                            <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                rel="stylesheet" />
+                            <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                rel="stylesheet" />
+                            <link
+                                href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                rel="stylesheet" />
+                            <style>
+                                body {
+                                    font-family: 'Cairo', sans-serif;
+                                    margin: 0;
+                                    padding: 0;
+                                    overflow-x: hidden;
+                                }
+
+                                .slide-container {
+                                    width: 100%;
+                                    min-height: 100vh;
+                                    position: relative;
+                                    background-color: #9b59b6;
+                                    overflow: hidden;
+                                }
+
+                                .circle {
+                                    position: absolute;
+                                    border-radius: 50%;
+                                }
+
+                                .title {
+                                    font-weight: 900;
+                                    color: #ffffff;
+                                    text-shadow: 2px 2px 0 #2c3e50;
+                                    line-height: 1.2;
+                                }
+
+                                .content {
+                                    color: #ffffff;
+                                    font-weight: 700;
+                                    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                                }
+
+                                .comparison-box {
+                                    background-color: rgba(255, 255, 255, 0.9);
+                                    border-radius: 20px;
+                                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                                    transition: transform 0.3s;
+                                }
+
+                                .comparison-box:hover {
+                                    transform: translateY(-5px);
+                                }
+
+                                .comparison-image {
+                                    width: 100%;
+                                    max-width: 180px;
+                                    height: auto;
+                                    object-fit: contain;
+                                    border-radius: 10px;
+                                    margin-bottom: 15px;
+                                }
+
+                                .main-comparison-image {
+                                    width: 100%;
+                                    max-width: 80%;
+                                    border-radius: 15px;
+                                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+                                    margin-bottom: 20px;
+                                }
+
+                                /* Responsive adjustments */
+                                @media (max-width: 1024px) {
+                                    .title {
+                                        font-size: 2.5rem;
+                                    }
+
+                                    .content {
+                                        font-size: 1.25rem;
+                                    }
+
+                                    .comparison-box {
+                                        padding: 1rem;
+                                    }
+
+                                    .comparison-box h3 {
+                                        font-size: 1.5rem;
+                                    }
+
+                                    .comparison-box ul {
+                                        font-size: 1rem;
+                                    }
+
+                                    .grid-cols-2 {
+                                        grid-template-columns: 1fr;
+                                    }
+
+                                    .main-comparison-image {
+                                        max-width: 90%;
+                                    }
+
+                                    .circle:nth-child(1) {
+                                        width: 200px;
+                                        height: 200px;
+                                        top: -100px;
+                                        right: -50px;
+                                    }
+
+                                    .circle:nth-child(2) {
+                                        width: 150px;
+                                        height: 150px;
+                                        bottom: -50px;
+                                        left: -25px;
+                                    }
+                                }
+
+                                @media (max-width: 640px) {
+                                    .title {
+                                        font-size: 1.75rem;
+                                    }
+
+                                    .content {
+                                        font-size: 1rem;
+                                    }
+
+                                    .comparison-box {
+                                        padding: 0.75rem;
+                                    }
+
+                                    .comparison-box h3 {
+                                        font-size: 1.25rem;
+                                    }
+
+                                    .comparison-box ul {
+                                        font-size: 0.875rem;
+                                    }
+
+                                    .bottom-note {
+                                        font-size: 1rem;
+                                        padding: 0.5rem 1rem;
+                                    }
+
+                                    .main-comparison-image {
+                                        max-width: 95%;
+                                    }
+
+                                    .circle:nth-child(1) {
+                                        width: 150px;
+                                        height: 150px;
+                                        top: -75px;
+                                        right: -25px;
+                                    }
+
+                                    .circle:nth-child(2) {
+                                        width: 100px;
+                                        height: 100px;
+                                        bottom: -25px;
+                                        left: -10px;
+                                    }
+
+                                    .icon-top-left,
+                                    .icon-bottom-right {
+                                        font-size: 1.5rem;
+                                    }
+                                }
+                            </style>
+                        </head>
+
+                        <body>
+                            <div class="slide-container bg-purple-600">
+                                <!-- Decorative circles -->
+                                <div class="circle bg-yellow-300 opacity-20"
+                                    style="width: 350px; height: 350px; top: -150px; right: -100px;"></div>
+                                <div class="circle bg-green-300 opacity-20"
+                                    style="width: 300px; height: 300px; bottom: -100px; left: -50px;"></div>
+                                <!-- Header -->
+                                <div class="pt-6 px-4 sm:px-8 lg:px-16">
+                                    <h1 class="title text-3xl sm:text-4xl lg:text-5xl mb-4">كارت الصوت = الأذن</h1>
+                                    <p class="content text-lg sm:text-xl lg:text-2xl mb-6">كارت الصوت يسمع الموسيقى
+                                        والأصوات ويحولها لكلام نسمعه بإذننا.</p>
+                                </div>
+                                <!-- Main content with comparison -->
+                                <div class="flex flex-col items-center justify-center px-4 sm:px-8 lg:px-12 py-2">
+                                    <!-- Main comparison image -->
+                                    <img alt="مقارنة كارت الصوت والأذن" class="main-comparison-image"
+                                        src="https://page.gensparksite.com/slides_images/bfc105cb871a76daee1a65d2e620dd04.jpg" />
+                                    <!-- Comparison details in two columns -->
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8 w-full max-w-5xl">
+                                        <!-- Sound Card side -->
+                                        <div class="flex flex-col items-center">
+                                            <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                                <h3 class="text-xl sm:text-2xl font-bold text-purple-800 mb-2">كارت
+                                                    الصوت</h3>
+                                                <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                                    <li>يستقبل الأصوات من البرامج</li>
+                                                    <li>يحول البيانات الرقمية إلى موجات صوتية</li>
+                                                    <li>يوصل الصوت للسماعات</li>
+                                                    <li>يسجل الصوت من الميكروفون</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <!-- Human Ear side -->
+                                        <div class="flex flex-col items-center">
+                                            <div class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                                <h3 class="text-xl sm:text-2xl font-bold text-green-800 mb-2">الأذن
+                                                </h3>
+                                                <ul class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                                    <li>تستقبل الأصوات من البيئة</li>
+                                                    <li>تحول الموجات الصوتية إلى إشارات عصبية</li>
+                                                    <li>توصل الصوت للدماغ</li>
+                                                    <li>تساعدنا على السمع والتوازن</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Bottom explanatory note -->
+                                <div class="absolute bottom-4 sm:bottom-8 left-0 right-0 text-center">
+                                    <div
+                                        class="bg-white bg-opacity-80 mx-auto max-w-xl sm:max-w-3xl rounded-full py-2 sm:py-3 px-4 sm:px-8 bottom-note">
+                                        <p class="text-lg sm:text-xl font-bold text-purple-800">كلاهما يستقبل
+                                            الأصوات ويحولها لشيء نفهمه</p>
+                                    </div>
+                                </div>
+                                <!-- Decorative elements -->
+                                <div class="absolute top-5 left-5 icon-top-left">
+                                    <i class="fas fa-music text-2xl sm:text-3xl lg:text-4xl text-yellow-300"></i>
+                                </div>
+                                <div class="absolute bottom-5 right-5 icon-bottom-right">
+                                    <i
+                                        class="fas fa-headphones text-2xl sm:text-3xl lg:text-4xl text-white opacity-60"></i>
+                                </div>
+                            </div>
+                            <div class="separator"></div>
+                            <!-- ===================================== -->
+                            <!DOCTYPE html>
+                            <html dir="rtl" lang="ar">
+
+                            <head>
+                                <meta charset="utf-8" />
+                                <meta name="viewport"
+                                    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                                <title>لوحة المفاتيح = الفم</title>
+                                <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                    rel="stylesheet" />
+                                <link
+                                    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                    rel="stylesheet" />
+                                <link
+                                    href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                    rel="stylesheet" />
+                                <style>
+                                    body {
+                                        font-family: 'Cairo', sans-serif;
+                                        margin: 0;
+                                        padding: 0;
+                                        overflow-x: hidden;
+                                    }
+
+                                    .slide-container {
+                                        width: 100vw;
+                                        min-height: 100vh;
+                                        position: relative;
+                                        background-color: #9b59b6;
+                                        overflow: hidden;
+                                    }
+
+                                    .circle {
+                                        position: absolute;
+                                        border-radius: 50%;
+                                    }
+
+                                    .title {
+                                        font-weight: 900;
+                                        color: #ffffff;
+                                        text-shadow: 2px 2px 0 #2c3e50;
+                                        line-height: 1.2;
+                                    }
+
+                                    .content {
+                                        color: #ffffff;
+                                        font-weight: 700;
+                                        text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                                    }
+
+                                    .comparison-box {
+                                        background-color: rgba(255, 255, 255, 0.9);
+                                        border-radius: 20px;
+                                        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                                        transition: transform 0.3s;
+                                    }
+
+                                    .comparison-box:hover {
+                                        transform: translateY(-5px);
+                                    }
+
+                                    .main-image {
+                                        border-radius: 15px;
+                                        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+                                        width: 100%;
+                                        max-width: 90%;
+                                        height: auto;
+                                    }
+
+                                    @media (max-width: 768px) {
+                                        .slide-container {
+                                            min-height: auto;
+                                            padding-bottom: 2rem;
+                                        }
+
+                                        .title {
+                                            font-size: 1.5rem;
+                                        }
+
+                                        .content {
+                                            font-size: 1rem;
+                                        }
+
+                                        .grid {
+                                            grid-template-columns: 1fr;
+                                            gap: 1rem;
+                                        }
+
+                                        .comparison-box {
+                                            padding: 1rem;
+                                        }
+
+                                        .fas.fa-keyboard,
+                                        .fas.fa-comment-alt {
+                                            font-size: 3rem;
+                                        }
+
+                                        .text-2xl {
+                                            font-size: 1.25rem;
+                                        }
+
+                                        .text-lg {
+                                            font-size: 0.875rem;
+                                        }
+
+                                        .bottom-note {
+                                            max-width: 90%;
+                                            padding: 0.5rem 1rem;
+                                            font-size: 0.875rem;
+                                        }
+
+                                        .circle {
+                                            display: none;
+                                            /* Hide decorative circles on small screens */
+                                        }
+
+                                        .fas.fa-comment-dots,
+                                        .fas.fa-keyboard {
+                                            font-size: 1.5rem;
+                                        }
+
+                                        .main-image {
+                                            max-width: 100%;
+                                        }
+                                    }
+
+                                    @media (min-width: 769px) and (max-width: 1024px) {
+                                        .title {
+                                            font-size: 2.5rem;
+                                        }
+
+                                        .content {
+                                            font-size: 1.25rem;
+                                        }
+
+                                        .fas.fa-keyboard,
+                                        .fas.fa-comment-alt {
+                                            font-size: 4rem;
+                                        }
+
+                                        .main-image {
+                                            max-width: 80%;
+                                        }
+                                    }
+                                </style>
+                            </head>
+
+                            <body>
+                                <div class="slide-container bg-purple-600">
+                                    <!-- Decorative circles -->
+                                    <div class="circle bg-pink-300 opacity-20"
+                                        style="width: 20vw; height: 20vw; top: -10vw; right: -5vw;"></div>
+                                    <div class="circle bg-indigo-300 opacity-20"
+                                        style="width: 15vw; height: 15vw; bottom: -5vw; left: -2.5vw;"></div>
+                                    <!-- Header -->
+                                    <div class="pt-6 px-4 md:pt-10 md:px-16">
+                                        <h1 class="title text-3xl md:text-5xl mb-6">لوحة المفاتيح = الفم (الإدخال)
+                                        </h1>
+                                        <p class="content text-xl md:text-2xl mb-6">لوحة المفاتيح تدخل أوامر
+                                            للكمبيوتر زي الفم لما نقول كلام ونوصل أفكارنا.</p>
+                                    </div>
+                                    <!-- Main image for comparison -->
+                                    <div class="flex justify-center items-center px-4 md:px-8 py-2 mb-4">
+                                        <img alt="مقارنة بين لوحة المفاتيح والفم" class="main-image"
+                                            src="https://page.gensparksite.com/slides_images/9df1c0c49e1786e1ea169cc9cd18ede8.jpg" />
+                                    </div>
+                                    <!-- Main content with comparison -->
+                                    <div class="flex justify-center items-center px-4 md:px-12 py-1">
+                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 w-full">
+                                            <!-- Keyboard side -->
+                                            <div class="flex flex-col items-center">
+                                                <div class="comparison-box p-4 md:p-4 flex flex-col items-center">
+                                                    <i
+                                                        class="fas fa-keyboard text-4xl md:text-6xl text-purple-600 mb-4"></i>
+                                                    <h3 class="text-xl md:text-2xl font-bold text-purple-800 mb-2">
+                                                        لوحة المفاتيح</h3>
+                                                    <ul class="text-base md:text-lg text-gray-700 mr-4 list-disc">
+                                                        <li>تدخل الأوامر والكلمات للكمبيوتر</li>
+                                                        <li>تساعدك على التواصل مع الكمبيوتر</li>
+                                                        <li>توفر طريقة سهلة لإدخال المعلومات</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <!-- Mouth side -->
+                                            <div class="flex flex-col items-center">
+                                                <div class="comparison-box p-4 md:p-4 flex flex-col items-center">
+                                                    <i
+                                                        class="fas fa-comment-alt text-4xl md:text-6xl text-indigo-600 mb-4"></i>
+                                                    <h3 class="text-xl md:text-2xl font-bold text-indigo-800 mb-2">
+                                                        الفم</h3>
+                                                    <ul class="text-base md:text-lg text-gray-700 mr-4 list-disc">
+                                                        <li>يساعد في نقل الكلام والأفكار للآخرين</li>
+                                                        <li>يتيح لنا التواصل مع العالم</li>
+                                                        <li>يخرج الصوت لتوصيل المعلومات</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Bottom explanatory note -->
+                                    <div class="absolute bottom-4 md:bottom-8 left-0 right-0 text-center">
+                                        <div
+                                            class="bg-white bg-opacity-80 mx-auto max-w-3xl rounded-full py-2 md:py-3 px-4 md:px-8 bottom-note">
+                                            <p class="text-lg md:text-xl font-bold text-purple-800">بدون لوحة
+                                                المفاتيح، يصعب على الكمبيوتر فهم أوامرك!</p>
+                                        </div>
+                                    </div>
+                                    <!-- Decorative elements -->
+                                    <div class="absolute top-5 left-5">
+                                        <i class="fas fa-comment-dots text-2xl md:text-4xl text-yellow-300"></i>
+                                    </div>
+                                    <div class="absolute bottom-5 right-5">
+                                        <i class="fas fa-keyboard text-2xl md:text-4xl text-white opacity-60"></i>
+                                    </div>
+                                </div>
+                                <div class="separator"></div>
+                                <!-- ===================================== -->
+                                <!DOCTYPE html>
+                                <html dir="rtl" lang="ar">
+
+                                <head>
+                                    <meta charset="utf-8" />
+                                    <meta
+                                        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                                        name="viewport" />
+                                    <title>الشاشة = العين/الفم (الإخراج)</title>
+                                    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                        rel="stylesheet" />
+                                    <link
+                                        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                        rel="stylesheet" />
+                                    <link
+                                        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                        rel="stylesheet" />
+                                    <style>
+                                        body {
+                                            font-family: 'Cairo', sans-serif;
+                                            overflow-x: hidden;
+                                            margin: 0;
+                                            padding: 0;
+                                        }
+
+                                        .slide-container {
+                                            width: 100%;
+                                            min-height: 100vh;
+                                            position: relative;
+                                            background-color: #3498db;
+                                            overflow: hidden;
+                                            padding: 2rem 1rem;
+                                        }
+
+                                        .circle {
+                                            position: absolute;
+                                            border-radius: 50%;
+                                        }
+
+                                        .title {
+                                            font-weight: 900;
+                                            color: #ffffff;
+                                            text-shadow: 2px 2px 0 #2c3e50;
+                                            font-size: clamp(2rem, 5vw, 3rem);
+                                            line-height: 1.2;
+                                        }
+
+                                        .content {
+                                            color: #ffffff;
+                                            font-weight: 700;
+                                            text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                                            font-size: clamp(1rem, 3vw, 1.5rem);
+                                        }
+
+                                        .comparison-box {
+                                            background-color: rgba(255, 255, 255, 0.9);
+                                            border-radius: 1rem;
+                                            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                                            transition: transform 0.3s;
+                                            padding: 1rem;
+                                        }
+
+                                        .comparison-box:hover {
+                                            transform: translateY(-5px);
+                                        }
+
+                                        @media (max-width: 768px) {
+                                            .comparison-box {
+                                                width: 100%;
+                                            }
+                                        }
+                                    </style>
+                                </head>
+
+                                <body>
+                                    <div class="slide-container bg-blue-500">
+                                        <!-- Decorative circles -->
+                                        <div class="circle bg-yellow-300 opacity-20"
+                                            style="width: clamp(150px, 25vw, 200px); height: clamp(150px, 25vw, 200px); top: -50px; right: -50px;">
+                                        </div>
+                                        <div class="circle bg-green-300 opacity-20"
+                                            style="width: clamp(120px, 20vw, 150px); height: clamp(120px, 20vw, 150px); bottom: -40px; left: -40px;">
+                                        </div>
+                                        <!-- Header -->
+                                        <div class="pt-6 px-4 md:pt-10 md:px-16">
+                                            <h1 class="title mb-4 text-center">الشاشة = العين/الفم (الإخراج)</h1>
+                                            <p class="content mb-6 text-center">الشاشة تظهر النتائج والمعلومات، زي
+                                                العين اللي بتشوف أو الفم اللي بيطلع الصوت.</p>
+                                        </div>
+                                        <!-- Main content with comparison -->
+                                        <div class="flex justify-center items-center px-4 py-4 md:px-12 md:py-4">
+                                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full">
+                                                <!-- Computer side -->
+                                                <div class="flex flex-col items-center">
+                                                    <div class="comparison-box flex flex-col items-center">
+                                                        <i
+                                                            class="fas fa-desktop text-4xl md:text-8xl text-blue-600 mb-4"></i>
+                                                        <h3 class="text-lg md:text-2xl font-bold text-blue-800 mb-2">
+                                                            الشاشة</h3>
+                                                        <ul class="text-sm md:text-lg text-gray-700 mr-4 list-disc">
+                                                            <li>تعرض المعلومات والصور</li>
+                                                            <li>تظهر نتائج عمليات الكمبيوتر</li>
+                                                            <li>تساعدنا في رؤية ما يفعله الكمبيوتر</li>
+                                                            <li>بألوان متنوعة وأحجام مختلفة</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <!-- Human side -->
+                                                <div class="flex flex-col items-center">
+                                                    <div class="comparison-box flex flex-col items-center">
+                                                        <div
+                                                            class="flex items-center justify-center gap-2 md:gap-4 mb-4">
+                                                            <i
+                                                                class="fas fa-eye text-3xl md:text-7xl text-green-600"></i>
+                                                            <i
+                                                                class="fas fa-comment text-3xl md:text-7xl text-green-600"></i>
+                                                        </div>
+                                                        <h3 class="text-lg md:text-2xl font-bold text-green-800 mb-2">
+                                                            العين/الفم</h3>
+                                                        <ul class="text-sm md:text-lg text-gray-700 mr-4 list-disc">
+                                                            <li>العين ترى العالم من حولنا</li>
+                                                            <li>الفم يعبر عن أفكارنا للآخرين</li>
+                                                            <li>نخرج المعلومات للعالم الخارجي</li>
+                                                            <li>وسائل للتواصل والتفاعل مع الآخرين</li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- Bottom explanatory note -->
+                                        <div class="absolute bottom-4 left-0 right-0 text-center">
+                                            <div class="bg-white bg-opacity-80 mx-auto max-w-xl rounded-full py-2 px-4">
+                                                <p class="text-base md:text-xl font-bold text-blue-800">الشاشة هي
+                                                    نافذة الكمبيوتر على العالم، تماماً مثل العين والفم عند الإنسان!
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <!-- Decorative elements -->
+                                        <div class="absolute top-5 left-5">
+                                            <i class="fas fa-tv text-2xl md:text-4xl text-yellow-300"></i>
+                                        </div>
+                                        <div class="absolute bottom-5 right-5">
+                                            <i class="fas fa-laptop text-2xl md:text-4xl text-white opacity-60"></i>
+                                        </div>
+                                    </div>
+                                    <div class="separator"></div>
+                                    <!-- ===================================== -->
+                                    <!DOCTYPE html>
+                                    <html dir="rtl" lang="ar">
+
+                                    <head>
+                                        <meta charset="utf-8" />
+                                        <meta
+                                            content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                                            name="viewport" />
+                                        <title>السوفتوير = الروح</title>
+                                        <link
+                                            href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                            rel="stylesheet" />
+                                        <link
+                                            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                            rel="stylesheet" />
+                                        <link
+                                            href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                            rel="stylesheet" />
+                                        <style>
+                                            body {
+                                                font-family: 'Cairo', sans-serif;
+                                                margin: 0;
+                                                padding: 0;
+                                                overflow-x: hidden;
+                                            }
+
+                                            .slide-container {
+                                                width: 100%;
+                                                min-height: 100vh;
+                                                position: relative;
+                                                background-color: #9b59b6;
+                                                overflow: hidden;
+                                            }
+
+                                            .circle {
+                                                position: absolute;
+                                                border-radius: 50%;
+                                            }
+
+                                            .title {
+                                                font-weight: 900;
+                                                color: #ffffff;
+                                                text-shadow: 2px 2px 0 #2c3e50;
+                                                line-height: 1.2;
+                                            }
+
+                                            .content {
+                                                color: #ffffff;
+                                                font-weight: 700;
+                                                text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2);
+                                            }
+
+                                            .comparison-box {
+                                                background-color: rgba(255, 255, 255, 0.9);
+                                                border-radius: 20px;
+                                                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+                                                transition: transform 0.3s;
+                                            }
+
+                                            .comparison-box:hover {
+                                                transform: translateY(-5px);
+                                            }
+
+                                            /* Responsive adjustments */
+                                            @media (max-width: 1024px) {
+                                                .title {
+                                                    font-size: 2.5rem;
+                                                }
+
+                                                .content {
+                                                    font-size: 1.25rem;
+                                                }
+
+                                                .comparison-box {
+                                                    padding: 1rem;
+                                                }
+
+                                                .comparison-box i {
+                                                    font-size: 4rem;
+                                                }
+
+                                                .comparison-box h3 {
+                                                    font-size: 1.5rem;
+                                                }
+
+                                                .comparison-box ul {
+                                                    font-size: 1rem;
+                                                }
+
+                                                .grid-cols-2 {
+                                                    grid-template-columns: 1fr;
+                                                }
+
+                                                .circle:nth-child(1) {
+                                                    width: 200px;
+                                                    height: 200px;
+                                                    top: -100px;
+                                                    right: -50px;
+                                                }
+
+                                                .circle:nth-child(2) {
+                                                    width: 150px;
+                                                    height: 150px;
+                                                    bottom: -50px;
+                                                    left: -25px;
+                                                }
+                                            }
+
+                                            @media (max-width: 640px) {
+                                                .title {
+                                                    font-size: 1.75rem;
+                                                }
+
+                                                .content {
+                                                    font-size: 1rem;
+                                                }
+
+                                                .comparison-box {
+                                                    padding: 0.75rem;
+                                                }
+
+                                                .comparison-box i {
+                                                    font-size: 3rem;
+                                                }
+
+                                                .comparison-box h3 {
+                                                    font-size: 1.25rem;
+                                                }
+
+                                                .comparison-box ul {
+                                                    font-size: 0.875rem;
+                                                }
+
+                                                .bottom-note {
+                                                    font-size: 1rem;
+                                                    padding: 0.5rem 1rem;
+                                                }
+
+                                                .circle:nth-child(1) {
+                                                    width: 150px;
+                                                    height: 150px;
+                                                    top: -75px;
+                                                    right: -25px;
+                                                }
+
+                                                .circle:nth-child(2) {
+                                                    width: 100px;
+                                                    height: 100px;
+                                                    bottom: -25px;
+                                                    left: -10px;
+                                                }
+
+                                                .icon-top-left,
+                                                .icon-bottom-right {
+                                                    font-size: 1.5rem;
+                                                }
+                                            }
+                                        </style>
+                                    </head>
+
+                                    <body>
+                                        <div class="slide-container bg-purple-600">
+                                            <!-- Decorative circles -->
+                                            <div class="circle bg-yellow-300 opacity-20"
+                                                style="width: 350px; height: 350px; top: -150px; right: -100px;">
+                                            </div>
+                                            <div class="circle bg-blue-300 opacity-20"
+                                                style="width: 300px; height: 300px; bottom: -100px; left: -50px;">
+                                            </div>
+                                            <!-- Header -->
+                                            <div class="pt-6 px-4 sm:px-8 lg:px-16">
+                                                <h1 class="title text-3xl sm:text-4xl lg:text-5xl mb-4">السوفتوير =
+                                                    الروح</h1>
+                                                <p class="content text-lg sm:text-xl lg:text-2xl mb-6">السوفتوير هو
+                                                    الروح التي تجعل كل شيء يشتغل! بدونها الكمبيوتر ما يتحركش زي جسم
+                                                    بلا روح.</p>
+                                            </div>
+                                            <!-- Main content with comparison -->
+                                            <div class="flex justify-center items-center px-4 sm:px-8 lg:px-12 py-4">
+                                                <div
+                                                    class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-8 w-full max-w-5xl">
+                                                    <!-- Software side -->
+                                                    <div class="flex flex-col items-center">
+                                                        <div
+                                                            class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                                            <i
+                                                                class="fas fa-code text-6xl sm:text-7xl lg:text-8xl text-purple-600 mb-4"></i>
+                                                            <h3
+                                                                class="text-xl sm:text-2xl font-bold text-purple-800 mb-2">
+                                                                السوفتوير</h3>
+                                                            <ul
+                                                                class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                                                <li>مجموعة من التعليمات والبرامج</li>
+                                                                <li>غير مرئية وغير ملموسة</li>
+                                                                <li>تعطي الحياة للكمبيوتر</li>
+                                                                <li>تجعل الأجهزة تعمل وتتواصل مع بعضها</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                    <!-- Soul side -->
+                                                    <div class="flex flex-col items-center">
+                                                        <div
+                                                            class="comparison-box p-4 sm:p-6 flex flex-col items-center">
+                                                            <i
+                                                                class="fas fa-heart text-6xl sm:text-7xl lg:text-8xl text-pink-600 mb-4"></i>
+                                                            <h3
+                                                                class="text-xl sm:text-2xl font-bold text-pink-800 mb-2">
+                                                                الروح</h3>
+                                                            <ul
+                                                                class="text-base sm:text-lg text-gray-700 mr-4 list-disc">
+                                                                <li>تجعل الجسم يتحرك ويعمل</li>
+                                                                <li>غير مرئية ولا نراها بالعين</li>
+                                                                <li>بدونها الجسم لا يعمل</li>
+                                                                <li>تربط أجزاء الجسم المختلفة معاً</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <!-- Bottom explanatory note -->
+                                            <div class="absolute bottom-4 sm:bottom-8 left-0 right-0 text-center">
+                                                <div
+                                                    class="bg-white bg-opacity-80 mx-auto max-w-xl sm:max-w-3xl rounded-full py-2 sm:py-3 px-4 sm:px-8 bottom-note">
+                                                    <p class="text-lg sm:text-xl font-bold text-purple-800">مثل ما
+                                                        الروح بتخلي الجسم يعيش، البرامج بتخلي الكمبيوتر يشتغل!</p>
+                                                </div>
+                                            </div>
+                                            <!-- Decorative elements -->
+                                            <div class="absolute top-5 left-5 icon-top-left">
+                                                <i
+                                                    class="fas fa-magic text-2xl sm:text-3xl lg:text-4xl text-yellow-300"></i>
+                                            </div>
+                                            <div class="absolute bottom-5 right-5 icon-bottom-right">
+                                                <i
+                                                    class="fas fa-brain text-2xl sm:text-3xl lg:text-4xl text-white opacity-60"></i>
+                                            </div>
+                                        </div>
+                                        <div class="separator"></div>
+                                        <!-- ===================================== -->
+                                        <!DOCTYPE html>
+                                        <html dir="rtl" lang="ar">
+
+                                        <head>
+                                            <meta charset="utf-8" />
+                                            <meta name="viewport"
+                                                content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+                                            <title>مُلخص رحلة الكمبيوتر وجسم الإنسان</title>
+                                            <link
+                                                href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                                rel="stylesheet" />
+                                            <link
+                                                href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                                rel="stylesheet" />
+                                            <link
+                                                href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                                rel="stylesheet" />
+                                            <style>
+                                                body {
+                                                    font-family: 'Cairo', sans-serif;
+                                                    margin: 0;
+                                                    padding: 0;
+                                                    overflow-x: hidden;
+                                                }
+
+                                                .slide-container {
+                                                    width: 100vw;
+                                                    min-height: 100vh;
+                                                    position: relative;
+                                                    background-color: #16a34a;
+                                                    overflow: hidden;
+                                                }
+
+                                                .circle {
+                                                    position: absolute;
+                                                    border-radius: 50%;
+                                                }
+
+                                                .title {
+                                                    font-weight: 900;
+                                                    color: #ffffff;
+                                                    text-shadow: 2px 2px 0 #2c3e50;
+                                                    line-height: 1.2;
+                                                }
+
+                                                .comparison-card {
+                                                    background-color: rgba(255, 255, 255, 0.95);
+                                                    border-radius: 16px;
+                                                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+                                                    transition: transform 0.2s, box-shadow 0.2s;
+                                                    cursor: pointer;
+                                                    overflow: hidden;
+                                                }
+
+                                                .comparison-card:hover {
+                                                    transform: translateY(-5px);
+                                                    box-shadow: 0 15px 20px -3px rgba(0, 0, 0, 0.3);
+                                                }
+
+                                                .card-header {
+                                                    padding: 0.5rem 1rem;
+                                                    color: white;
+                                                    font-weight: bold;
+                                                    text-align: center;
+                                                }
+
+                                                .card-body {
+                                                    padding: 1rem;
+                                                }
+
+                                                @media (max-width: 768px) {
+                                                    .slide-container {
+                                                        min-height: auto;
+                                                        padding-bottom: 2rem;
+                                                    }
+
+                                                    .title {
+                                                        font-size: 1.5rem;
+                                                    }
+
+                                                    .content {
+                                                        font-size: 1rem;
+                                                    }
+
+                                                    .grid {
+                                                        grid-template-columns: 1fr;
+                                                        gap: 1rem;
+                                                    }
+
+                                                    .card-header {
+                                                        font-size: 0.875rem;
+                                                        padding: 0.5rem;
+                                                    }
+
+                                                    .card-body {
+                                                        padding: 0.75rem;
+                                                    }
+
+                                                    .fas {
+                                                        font-size: 2rem !important;
+                                                    }
+
+                                                    .text-2xl {
+                                                        font-size: 1rem;
+                                                    }
+
+                                                    .text-xl {
+                                                        font-size: 0.875rem;
+                                                    }
+
+                                                    .footer-note {
+                                                        max-width: 90%;
+                                                        padding: 0.5rem 1rem;
+                                                        font-size: 0.875rem;
+                                                    }
+
+                                                    .circle {
+                                                        display: none;
+                                                        /* Hide decorative circles on small screens */
+                                                    }
+
+                                                    .fas.fa-cogs,
+                                                    .fas.fa-child {
+                                                        font-size: 1.5rem;
+                                                    }
+                                                }
+
+                                                @media (min-width: 769px) and (max-width: 1024px) {
+                                                    .title {
+                                                        font-size: 2.5rem;
+                                                    }
+
+                                                    .content {
+                                                        font-size: 1.25rem;
+                                                    }
+
+                                                    .grid {
+                                                        grid-template-columns: repeat(2, 1fr);
+                                                        gap: 1.5rem;
+                                                    }
+
+                                                    .fas {
+                                                        font-size: 3rem !important;
+                                                    }
+
+                                                    .card-header {
+                                                        font-size: 1rem;
+                                                    }
+                                                }
+                                            </style>
+                                        </head>
+
+                                        <body>
+                                            <div class="slide-container bg-green-600">
+                                                <!-- Decorative circles -->
+                                                <div class="circle bg-yellow-300 opacity-20"
+                                                    style="width: 25vw; height: 25vw; top: -12vw; right: -6vw;">
+                                                </div>
+                                                <div class="circle bg-blue-300 opacity-20"
+                                                    style="width: 20vw; height: 20vw; bottom: -9vw; left: -6vw;">
+                                                </div>
+                                                <!-- Header -->
+                                                <div class="pt-6 px-4 md:pt-8 md:px-16">
+                                                    <h1 class="title text-3xl md:text-5xl mb-4 text-center">مُلخص
+                                                        رحلة الكمبيوتر وجسم الإنسان</h1>
+                                                    <p
+                                                        class="content text-xl md:text-2xl mb-6 text-center text-white font-bold">
+                                                        كل جزء في الكمبيوتر يقابله جزء في جسمنا! شوف الصور وفكر: لو
+                                                        كنت كمبيوتر، كنت تحب تبقى أي جزء؟</p>
+                                                </div>
+                                                <!-- Main content with comparison cards -->
+                                                <div class="px-4 md:px-8 py-2">
+                                                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                                                        <!-- CPU = Brain -->
+                                                        <div class="comparison-card">
+                                                            <div class="card-header bg-purple-600">
+                                                                المعالج (CPU) = العقل
+                                                            </div>
+                                                            <div class="card-body flex flex-col items-center">
+                                                                <div class="flex justify-between w-full">
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-microchip text-3xl md:text-5xl text-purple-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-purple-700">المعالج</span>
+                                                                    </div>
+                                                                    <div class="flex items-center">
+                                                                        <i
+                                                                            class="fas fa-equals text-xl md:text-2xl text-gray-600"></i>
+                                                                    </div>
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-brain text-3xl md:text-5xl text-purple-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-purple-700">العقل</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <!-- RAM = Stomach -->
+                                                        <div class="comparison-card">
+                                                            <div class="card-header bg-blue-600">
+                                                                الذاكرة (RAM) = المعدة
+                                                            </div>
+                                                            <div class="card-body flex flex-col items-center">
+                                                                <div class="flex justify-between w-full">
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-memory text-3xl md:text-5xl text-blue-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-blue-700">الذاكرة</span>
+                                                                    </div>
+                                                                    <div class="flex items-center">
+                                                                        <i
+                                                                            class="fas fa-equals text-xl md:text-2xl text-gray-600"></i>
+                                                                    </div>
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-hamburger text-3xl md:text-5xl text-blue-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-blue-700">المعدة</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <!-- Hard Disk = Brain memory -->
+                                                        <div class="comparison-card">
+                                                            <div class="card-header bg-red-600">
+                                                                القرص الصلب = الذاكرة الطويلة
+                                                            </div>
+                                                            <div class="card-body flex flex-col items-center">
+                                                                <div class="flex justify-between w-full">
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-hdd text-3xl md:text-5xl text-red-600 mb-2"></i>
+                                                                        <span class="font-bold text-red-700">القرص
+                                                                            الصلب</span>
+                                                                    </div>
+                                                                    <div class="flex items-center">
+                                                                        <i
+                                                                            class="fas fa-equals text-xl md:text-2xl text-gray-600"></i>
+                                                                    </div>
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-book-open text-3xl md:text-5xl text-red-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-red-700">الذكريات</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <!-- GPU = Eye -->
+                                                        <div class="comparison-card">
+                                                            <div class="card-header bg-green-600">
+                                                                كارت الشاشة (GPU) = العين
+                                                            </div>
+                                                            <div class="card-body flex flex-col items-center">
+                                                                <div class="flex justify-between w-full">
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-tv text-3xl md:text-5xl text-green-600 mb-2"></i>
+                                                                        <span class="font-bold text-green-700">كارت
+                                                                            الشاشة</span>
+                                                                    </div>
+                                                                    <div class="flex items-center">
+                                                                        <i
+                                                                            class="fas fa-equals text-xl md:text-2xl text-gray-600"></i>
+                                                                    </div>
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-eye text-3xl md:text-5xl text-green-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-green-700">العين</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <!-- Sound Card = Ear -->
+                                                        <div class="comparison-card">
+                                                            <div class="card-header bg-yellow-600">
+                                                                كارت الصوت = الأذن
+                                                            </div>
+                                                            <div class="card-body flex flex-col items-center">
+                                                                <div class="flex justify-between w-full">
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-volume-up text-3xl md:text-5xl text-yellow-600 mb-2"></i>
+                                                                        <span class="font-bold text-yellow-700">كارت
+                                                                            الصوت</span>
+                                                                    </div>
+                                                                    <div class="flex items-center">
+                                                                        <i
+                                                                            class="fas fa-equals text-xl md:text-2xl text-gray-600"></i>
+                                                                    </div>
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-ear text-3xl md:text-5xl text-yellow-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-yellow-700">الأذن</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <!-- Keyboard = Mouth (Input) -->
+                                                        <div class="comparison-card">
+                                                            <div class="card-header bg-pink-600">
+                                                                لوحة المفاتيح = الفم (الإدخال)
+                                                            </div>
+                                                            <div class="card-body flex flex-col items-center">
+                                                                <div class="flex justify-between w-full">
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-keyboard text-3xl md:text-5xl text-pink-600 mb-2"></i>
+                                                                        <span class="font-bold text-pink-700">لوحة
+                                                                            المفاتيح</span>
+                                                                    </div>
+                                                                    <div class="flex items-center">
+                                                                        <i
+                                                                            class="fas fa-equals text-xl md:text-2xl text-gray-600"></i>
+                                                                    </div>
+                                                                    <div class="flex flex-col items-center w-5/12">
+                                                                        <i
+                                                                            class="fas fa-comment text-3xl md:text-5xl text-pink-600 mb-2"></i>
+                                                                        <span
+                                                                            class="font-bold text-pink-700">الفم</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <!-- Footer -->
+                                                <div class="absolute bottom-4 md:bottom-8 left-0 right-0 text-center">
+                                                    <div
+                                                        class="bg-white bg-opacity-90 mx-auto max-w-2xl rounded-full py-2 md:py-3 px-4 md:px-8 shadow-lg footer-note">
+                                                        <p class="text-lg md:text-xl font-bold text-green-700">اضغط
+                                                            على البطاقات لتكتشف أكثر!</p>
+                                                    </div>
+                                                </div>
+                                                <!-- Decorative elements -->
+                                                <div class="absolute top-5 left-5">
+                                                    <i
+                                                        class="fas fa-cogs text-2xl md:text-4xl text-white opacity-70"></i>
+                                                </div>
+                                                <div class="absolute bottom-5 right-5">
+                                                    <i
+                                                        class="fas fa-child text-2xl md:text-4xl text-white opacity-70"></i>
+                                                </div>
+                                            </div>
+                                            <div class="separator"></div>
+                                            <!-- ===================================== -->
+                                            <!DOCTYPE html>
+                                            <html dir="rtl" lang="ar">
+
+                                            <head>
+                                                <meta charset="utf-8" />
+                                                <meta
+                                                    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+                                                    name="viewport" />
+                                                <title>شكراً! هل عندك أسئلة؟</title>
+                                                <link
+                                                    href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+                                                    rel="stylesheet" />
+                                                <link
+                                                    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+                                                    rel="stylesheet" />
+                                                <link
+                                                    href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+                                                    rel="stylesheet" />
+                                                <style>
+                                                    body {
+                                                        font-family: 'Cairo', sans-serif;
+                                                        overflow-x: hidden;
+                                                        margin: 0;
+                                                        padding: 0;
+                                                    }
+
+                                                    .slide-container {
+                                                        width: 100%;
+                                                        min-height: 100vh;
+                                                        position: relative;
+                                                        overflow: hidden;
+                                                        padding: 2rem 1rem;
+                                                    }
+
+                                                    .circle {
+                                                        position: absolute;
+                                                        border-radius: 50%;
+                                                    }
+
+                                                    .title {
+                                                        font-weight: 900;
+                                                        color: #ffffff;
+                                                        text-shadow: 2px 2px 0 #2c3e50;
+                                                        font-size: clamp(2rem, 5vw, 3rem);
+                                                        line-height: 1.2;
+                                                    }
+
+                                                    .question-bubble {
+                                                        background-color: rgba(255, 255, 255, 0.95);
+                                                        border-radius: 1rem;
+                                                        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                                                        transition: transform 0.2s;
+                                                        cursor: pointer;
+                                                        padding: 0.75rem;
+                                                    }
+
+                                                    .question-bubble:hover {
+                                                        transform: translateY(-5px);
+                                                    }
+
+                                                    .character {
+                                                        transition: transform 0.3s;
+                                                    }
+
+                                                    .character:hover {
+                                                        transform: scale(1.05);
+                                                    }
+
+                                                    @media (max-width: 768px) {
+                                                        .main-content {
+                                                            flex-direction: column;
+                                                        }
+
+                                                        .center-questions {
+                                                            width: 100%;
+                                                        }
+                                                    }
+                                                </style>
+                                            </head>
+
+                                            <body>
+                                                <div
+                                                    class="slide-container bg-gradient-to-r from-orange-500 to-yellow-400">
+                                                    <!-- Decorative circles -->
+                                                    <div class="circle bg-pink-300 opacity-30"
+                                                        style="width: clamp(150px, 25vw, 200px); height: clamp(150px, 25vw, 200px); top: -50px; left: -50px;">
+                                                    </div>
+                                                    <div class="circle bg-blue-300 opacity-30"
+                                                        style="width: clamp(120px, 20vw, 150px); height: clamp(120px, 20vw, 150px); bottom: -50px; right: -50px;">
+                                                    </div>
+                                                    <div class="circle bg-green-300 opacity-30"
+                                                        style="width: clamp(100px, 15vw, 120px); height: clamp(100px, 15vw, 120px); top: 50px; right: 50px;">
+                                                    </div>
+                                                    <!-- Header -->
+                                                    <div class="pt-6 px-4 md:pt-10 md:px-16">
+                                                        <h1 class="title mb-4 text-center">شكراً! هل عندك أسئلة؟
+                                                        </h1>
+                                                        <p
+                                                            class="text-base md:text-2xl mb-6 text-center text-white font-bold">
+                                                            نحب نسمع أفكاركم وأسئلتكم! استعدوا للمرح والتجربة.</p>
+                                                    </div>
+                                                    <!-- Main content with characters and questions -->
+                                                    <div class="flex justify-center items-center main-content">
+                                                        <div
+                                                            class="flex flex-col md:flex-row items-center justify-between w-11/12 md:w-10/12">
+                                                            <!-- Left character -->
+                                                            <div
+                                                                class="character flex flex-col items-center mb-4 md:mb-0">
+                                                                <div class="bg-white rounded-full p-4 md:p-6 shadow-lg">
+                                                                    <i
+                                                                        class="fas fa-desktop text-4xl md:text-8xl text-blue-600"></i>
+                                                                </div>
+                                                                <p
+                                                                    class="text-base md:text-xl font-bold text-white mt-2 md:mt-3">
+                                                                    كمبيوتر</p>
+                                                            </div>
+                                                            <!-- Center questions section -->
+                                                            <div
+                                                                class="flex flex-col items-center justify-center mx-4 center-questions">
+                                                                <div
+                                                                    class="text-center bg-white bg-opacity-90 py-4 px-6 rounded-xl shadow-lg mb-4 md:mb-6">
+                                                                    <h3
+                                                                        class="text-xl md:text-3xl font-bold text-orange-600 mb-4">
+                                                                        أسئلة مقترحة</h3>
+                                                                    <div class="grid grid-cols-1 gap-3">
+                                                                        <div class="question-bubble">
+                                                                            <p
+                                                                                class="text-base md:text-xl font-bold text-orange-700">
+                                                                                ما هو الجزء المفضل لك في الكمبيوتر؟
+                                                                            </p>
+                                                                        </div>
+                                                                        <div class="question-bubble">
+                                                                            <p
+                                                                                class="text-base md:text-xl font-bold text-green-700">
+                                                                                اكتشف أجزاء أخرى من الكمبيوتر لم
+                                                                                نذكرها!</p>
+                                                                        </div>
+                                                                        <div class="question-bubble">
+                                                                            <p
+                                                                                class="text-base md:text-xl font-bold text-blue-700">
+                                                                                كيف تشبه برامجك المفضلة "الروح"
+                                                                                للكمبيوتر؟</p>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="bg-white rounded-full py-2 px-6 shadow-lg">
+                                                                    <p
+                                                                        class="text-base md:text-2xl font-bold text-purple-700">
+                                                                        استمتعوا بالتعلم! 👍</p>
+                                                                </div>
+                                                            </div>
+                                                            <!-- Right character -->
+                                                            <div class="character flex flex-col items-center">
+                                                                <div class="bg-white rounded-full p-4 md:p-6 shadow-lg">
+                                                                    <i
+                                                                        class="fas fa-child text-4xl md:text-8xl text-green-600"></i>
+                                                                </div>
+                                                                <p
+                                                                    class="text-base md:text-xl font-bold text-white mt-2 md:mt-3">
+                                                                    إنسان</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- Footer with decorative elements -->
+                                                    <div class="absolute bottom-4 left-0 right-0">
+                                                        <div class="flex justify-center">
+                                                            <div
+                                                                class="bg-white bg-opacity-90 rounded-full py-2 px-6 md:py-3 md:px-10 shadow-lg flex items-center">
+                                                                <i
+                                                                    class="fas fa-lightbulb text-xl md:text-3xl text-yellow-500 mr-2 md:mr-4"></i>
+                                                                <p class="text-base md:text-xl font-bold text-gray-800">
+                                                                    تذكر دائماً: الكمبيوتر هو صديقك في التعلم
+                                                                    والمعرفة!</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <!-- Decorative elements -->
+                                                    <div class="absolute top-5 left-5">
+                                                        <i
+                                                            class="fas fa-question-circle text-2xl md:text-4xl text-white"></i>
+                                                    </div>
+                                                    <div class="absolute bottom-5 right-5">
+                                                        <i
+                                                            class="fas fa-check-circle text-2xl md:text-4xl text-white"></i>
+                                                    </div>
+                                                </div>
+                                            </body>
+
+                                            </html>
+                                        </body>
+
+                                        </html>
+                                    </body>
+
+                                    </html>
+                                </body>
+
+                                </html>
+                            </body>
+
+                            </html>
+                        </body>
+
+                        </html>
+                    </body>
+
+                    </html>
+                </body>
+
+                </html>
+            </body>
+
+            </html>
+        </body>
+
+        </html>
+    </body>
+
+    </html>
+</body>
+
+</html>
+</body>
+
+</html>
+</body>
+
+</html>
